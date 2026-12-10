@@ -1,0 +1,1 @@
+{ "image": "golang:1.22", "setup_command": "go mod download", "run_command": "go build ./... ", "test_command": "go test ./...", "artifact_globs": [] }
